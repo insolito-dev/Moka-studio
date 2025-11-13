@@ -1,0 +1,656 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  width: 100%;
+  background-color: #24120f;
+  position: fixed;
+}
+.cabecalho {
+  position: relative;
+  display: flex;
+}
+
+.logo {
+  margin-left: 50px;
+}
+.menu {
+  width: 570px;
+  height: 110px;
+  display: flex;
+  align-items: end;
+  justify-content: space-evenly;
+  margin-left: 300px;
+}
+.menu a {
+  color: #d7ccc8;
+  font-size: 15px;
+}
+.btn {
+  width: 231px;
+  height: 60px;
+  display: flex;
+  font-family: "Roboto", sans-serif;
+
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  color: #24120f;
+  background-color: #b08d57;
+  border-radius: 5px;
+  position: absolute;
+  right: 60px;
+  font-weight: 500;
+  bottom: 15px;
+}
+
+
+.banner {
+  width: 100%;
+  height: 100vh; /* ocupa toda a altura da tela */
+  background-image: url("./logo/banner2.svg");
+  background-size: contain; /* mostra a imagem inteira */
+  background-repeat: no-repeat;
+  background-position: center center; /* centraliza melhor */
+  background-attachment: scroll; /* evita recorte em mobile */
+  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.test{
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+  to bottom,
+  rgba(36, 18, 15, 1) 0%,
+  rgba(36, 18, 15, 0.5) 20%,
+  rgba(36, 18, 15, 0.2) 71%,
+  rgba(36, 18, 15, 0.0) 80%
+);
+
+}
+
+
+.cafes {
+  width: 1050px;
+  margin: 0 auto;
+  display: flex;
+  margin-top: 150px;
+  overflow-y: auto;
+  gap: 30px;
+}
+.estilo {
+  text-align: center;
+  margin: 10px 0 0px 0;
+  font-family: "Sanchez", serif;
+  font-weight: normal;
+  font-size: 38px;
+  color: #24120f;
+  font-size: 42px;
+}
+.linha {
+  width: 1000;
+  height: 1;
+  background-color: aqua;
+}
+
+.cafe-item {
+  display: flex;
+  width: 500px;
+  margin: 0px 0px 20px 0px;
+}
+.cafe-item img {
+  border-radius: 10px;
+  width: 200px;
+  height: 200px;
+
+  box-shadow: 0 6px 20px rgba(0, 128, 255, 0.4);
+}
+
+.cafe-info h2,
+.cafe-info p {
+  margin: 25px 0px 0px 20px;
+}
+.cafe-info h2 {
+  font-family: "Sanchez", serif;
+  font-weight: 500;
+}
+.cafe-info p {
+  font-size: 15px;
+}
+.semente-item img {
+  width: 150px;
+  height: 150px;
+  border-radius: 100px;
+}
+.tipos-sementes p:nth-child(2) {
+  text-align: center;
+  padding: 20px 0 30px 0;
+  font-size: 16px;
+  font-family: "Sanchez", serif;
+  color: #24120f;
+}
+
+.tipos-sementes {
+  background-color: #a17443;
+}
+
+.sementes {
+  margin: 0 150px;
+  display: flex;
+  padding: 30px;
+  gap: 50px;
+  overflow-y: auto;
+}
+.semente-item {
+  text-align: center;
+}
+
+.semente-item h3,
+.semente-item p {
+  width: 230px;
+}
+.semente-item h3 {
+  font-family: "Roboto", sans-serif;
+  font-size: 18px;
+}
+.semente-item p {
+  font-size: 12px;
+  padding-top: 10px;
+}
+.produtos {
+}
+.menu-produtos {
+  width: 500px;
+  margin: 0 auto;
+  display: flex;
+  padding: 20px 0px;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu-produtos a {
+  color: #a17443;
+  font-weight: 600;
+}
+.produto-lista {
+  width: 1000px;
+  margin: 0 auto;
+}
+.produto-flex {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+.produto-flex img {
+  width: 200px;
+  height: 200px;
+  border-radius: 10px;
+}
+.produto-flex figure {
+  height: 200px;
+  border-radius: 10px;
+  position: relative;
+  background-color: #24120f;
+}
+.produto-flex figure figcaption {
+  width: 100%;
+  height: 40px;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-shadow: #000;
+  font-family: "Sanchez", serif;
+  background-color: rgba(161, 116, 67, 0.7);
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+  font-size: 13px;
+  color: #fff;
+  position: absolute;
+  bottom: 0;
+  border-radius: 0px 0px 10px 10px;
+}
+.estilo-franquia {
+  background-color: #c79e71;
+  margin-top: 75px;
+}
+
+.franquia {
+  width: 1200px;
+  margin: 0 auto;
+  padding: 50px;
+}
+.franquia-info {
+  text-align: center;
+}
+.franquia-info h4 {
+  font-size: 28px;
+  font-family: "Sanchez", serif;
+  font-weight: 500;
+  padding-bottom: 20px;
+  color: #24120f;
+}
+.franquia-info p {
+  width: 570px;
+  margin: 0 auto;
+  font-size: 14px;
+  padding-top: 15px;
+}
+.franquia-info p:nth-child(3) {
+  font-size: 16px;
+  margin-top: 0px;
+}
+.franquia-beneficios {
+  background-color: #a17443;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+padding-bottom: 50px;
+  margin-top: 40px;
+  text-align: center;
+  border-radius: 80px;
+}
+.franquia-beneficios h5:nth-child(1) {
+  padding: 30px;
+  font-size: 23px;
+  font-family: "Sanchez", serif;
+  font-weight: 400;
+  color: #24120f;
+}
+.franquia-beneficios ul {
+  list-style-type: none;
+  width: 800px;
+
+  margin: 0 auto;
+}
+.franquia-beneficios ul li {
+  background-color: #f2f2f2;
+  margin-bottom: 15px;
+  height: 70px;
+  font-family: "Sanchez", serif;
+
+  padding-left: 30px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  border-radius: 5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.franquia-beneficios h5:nth-child(3){
+  font-size: 22px;
+    font-family: "Sanchez", serif;
+    font-weight: 400;
+  color: #24120f;
+  margin: 50px 0px 20px 0px;
+
+}
+.estilo-franquia p:nth-child(4){
+
+width: 570px;
+margin: 0 auto;
+line-height: 28px;
+font-size: 15px;
+    font-family: "Sanchez", serif;
+
+margin-bottom: 15px;
+}
+.franquia-beneficios p:nth-child(5){
+      margin: 40px;
+      color: #000;
+
+}
+
+.franquia-btn{
+  background-color: #24120F;
+  color: #f5f5f5;
+  padding: 20px;
+    font-family: "Roboto", sans-serif;
+    border-radius: 10px;
+    
+
+}
+.unidades{
+  margin: 0 auto;
+  text-align: center;
+}
+.unidades h5{
+  font-size: 23px;
+      font-family: "Sanchez", serif;
+      font-weight: 400;
+      margin: 50px 0 20px 0;
+
+}
+.unidades p{
+  padding: 20px;
+}
+.fotos-unidades{
+display: flex;
+justify-content: center;
+gap: 50px;
+margin-top: 50px;
+padding-bottom: 50px;
+
+}
+.fotos-unidades figure{
+position: relative;
+height: 300px;
+box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+border-radius: 10px;
+}
+.fotos-unidades  img{
+height: 100%;
+border-radius: 10px;
+box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+
+}
+.fotos-unidades figcaption{
+  width: 100%;
+  height: 50px;
+  position: absolute;
+bottom: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   background-color: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  font-size: 13px;
+  border-radius: 10px;
+  
+}
+.redes img{
+  width: 40px;
+  height: 40px;
+  filter: brightness(0) invert(1);
+
+
+  
+}
+
+footer{
+  text-align: center;
+  background-color: #24120F;
+}
+.redes{
+
+width: 270px;
+margin: 0 auto;
+display: flex;
+justify-content: space-around;
+margin-bottom: 20px;
+}
+.footer-p{
+  color: #fff;
+
+}
+.footer-p p {
+  padding: 10px;
+  font-size: 13px;
+}
+
+@media screen and (max-width: 1400px) {
+  /* Estilos para telas com largura até 768px */
+  
+}
+
+/* ========== CSS RESPONSIVO ========== */
+
+/* Telas até 1200px (notebooks pequenos) */
+@media screen and (max-width: 1200px) {
+  .menu {
+    margin-left: 100px;
+    width: auto;
+  }
+
+  .btn {
+    right: 20px;
+  }
+
+  .cafes,
+  .produto-lista {
+    width: 90%;
+  }
+
+  .franquia {
+    width: 90%;
+    padding: 40px 20px;
+  }
+
+  .sementes {
+    margin: 0 50px;
+  }
+}
+
+/* Telas até 992px (tablets na horizontal) */
+@media screen and (max-width: 992px) {
+  header {
+    position: relative;
+  }
+
+  .cabecalho {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 0;
+    height: auto;
+    padding-bottom: 20px;
+  }
+
+  .btn {
+    position: static;
+    margin: 20px 0;
+  }
+
+  .banner {
+    height: 400px;
+    background-size: cover;
+    background-attachment: scroll;
+  }
+
+  .cafes {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cafe-item {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .sementes {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .produto-flex {
+    flex-wrap: wrap;
+  }
+
+  .produto-flex figure {
+    width: 180px;
+  }
+
+  .franquia-beneficios ul {
+    width: 90%;
+  }
+
+  .fotos-unidades {
+    flex-wrap: wrap;
+  }
+}
+
+/* Telas até 768px (tablets na vertical e celulares grandes) */
+@media screen and (max-width: 768px) {
+  .logo {
+    margin-left: 0;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .banner {
+    height: 300px;
+  }
+
+  .estilo {
+    font-size: 30px;
+  }
+
+  .cafe-item {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cafe-item img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .franquia-info p,
+  .estilo-franquia p:nth-child(4) {
+    width: 90%;
+    font-size: 14px;
+  }
+
+  .franquia-beneficios ul li {
+    font-size: 14px;
+    height: auto;
+    padding: 15px;
+  }
+
+  .franquia-beneficios {
+    border-radius: 40px;
+  }
+
+  .unidades h5 {
+    font-size: 20px;
+  }
+
+  .fotos-unidades {
+    gap: 20px;
+  }
+
+  .fotos-unidades figure {
+    width: 80%;
+    height: 220px;
+  }
+
+  .redes {
+    width: 200px;
+  }
+}
+
+/* Telas até 576px (celulares comuns) */
+@media screen and (max-width: 576px) {
+  header {
+    position: relative;
+    padding: 10px 0;
+  }
+
+  .btn {
+    width: 180px;
+    height: 50px;
+    font-size: 16px;
+  }
+
+  .menu {
+    width: 100%;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .banner {
+    height: 250px;
+  }
+
+  .cafe-item img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .produto-flex img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .franquia-info h4 {
+    font-size: 22px;
+  }
+
+  .franquia-info p {
+    font-size: 13px;
+  }
+
+  .franquia-beneficios h5 {
+    font-size: 18px;
+  }
+
+  .franquia-beneficios ul {
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  .unidades p {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .fotos-unidades figure {
+    height: 180px;
+  }
+
+  footer {
+    font-size: 12px;
+  }
+}
+
+/* Telas muito pequenas (até 400px) */
+@media screen and (max-width: 400px) {
+  .banner {
+    height: 200px;
+  }
+
+  .btn {
+    width: 150px;
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .estilo {
+    font-size: 26px;
+  }
+
+  .cafe-info p {
+    font-size: 13px;
+  }
+
+  .sementes {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .fotos-unidades figure {
+    width: 90%;
+  }
+
+  .footer-p p {
+    font-size: 11px;
+  }
+}
+
+
